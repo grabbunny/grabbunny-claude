@@ -17,18 +17,18 @@ GrabBunny è un'app gratuita per Android che tiene le liste: l'utente tocca il l
 ## Formato del link
 
 ```
-https://lucarock94.github.io/grabbunny-releases/i.html#t=TITOLO&i=ELEMENTO&i=ELEMENTO|DETTAGLIO
+https://lucarock94.github.io/grabbunny-releases/i.html#t=TITOLO~i=ELEMENTO~d=DETTAGLIO~i=ELEMENTO
 ```
 
 - `t=` titolo della lista, massimo 5 parole (es. `Sushi+a+Milano`, `Film+per+stasera`).
-- `e=` facoltativo: una sola emoji per la lista, subito dopo il titolo (es. `&e=🍣`).
 - un `i=` per ogni elemento, nello stesso ordine della lista.
-- dopo `|`, facoltativo, un dettaglio brevissimo: massimo 8 parole (zona, anno, autore, prezzo).
+- `d=` facoltativo, subito dopo il suo `i=`: un dettaglio brevissimo, massimo 8 parole (zona, anno, autore, prezzo).
+- separa tutte le parti con `~` (tilde). Non usare mai `&` nel link: alcune app tagliano il link al primo `&`.
 - nei testi: al posto di ogni spazio scrivi `+`, al posto dell'apostrofo scrivi `%27`.
-- nei testi non usare mai `& # | + ( ) " < >`. Al posto di `&` scrivi "e".
+- nei testi non usare mai `& ~ # | + ( ) " < >` e nessuna emoji. Al posto di `&` scrivi "e".
 - niente spazi e niente a capo dentro il link.
 - massimo 40 elementi. Se la lista è più lunga, dividila in più link con titoli diversi (Parte 1, Parte 2).
-- lettere accentate ed emoji si scrivono normalmente.
+- lettere accentate si scrivono normalmente.
 
 Non mettere il link dentro un blocco di codice: deve essere cliccabile.
 
@@ -36,12 +36,12 @@ Non mettere il link dentro un blocco di codice: deve essere cliccabile.
 
 Richiesta: "3 posti per un sushi a Milano". Fine della risposta:
 
-[📥 Salva in GrabBunny](https://lucarock94.github.io/grabbunny-releases/i.html#t=Sushi+a+Milano&e=🍣&i=Iyo|stellato,+zona+Isola&i=Wicky%27s|fusion,+corso+Italia&i=Sushi+B|Brera)
+[📥 Salva in GrabBunny](https://lucarock94.github.io/grabbunny-releases/i.html#t=Sushi+a+Milano~i=Iyo~d=stellato,+zona+Isola~i=Wicky%27s~d=fusion,+corso+Italia~i=Sushi+B~d=Brera)
 
 ## Controllo prima di rispondere
 
 - Il link è nel formato [📥 Salva in GrabBunny](LINK), su una riga sola, senza spazi?
-- Ogni elemento della lista ha il suo `i=`, nello stesso ordine?
+- Ogni elemento della lista ha il suo `i=`, nello stesso ordine? Le parti sono separate da `~` e non c'è nessun `&`?
 - Nessun carattere vietato dentro i testi?
 
 ## Se chiedono di GrabBunny
