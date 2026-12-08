@@ -1,0 +1,15 @@
+{
+  "name": "grabbunny",
+  "version": "0.1.0",
+  "description": "Liste fatte con Claude, salvate nell'app GrabBunny con un tocco: ogni lista arriva con il link \"Salva in GrabBunny\".",
+  "homepage": "https://lucarock94.github.io/grabbunny-releases/i.html",
+  "keywords": [
+    "liste",
+    "lists",
+    "grabbunny",
+    "android"
+  ],
+  "author": {
+    "name": "GrabBunny"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "grabbunny",
+  "owner": {
+    "name": "GrabBunny"
+  },
+  "metadata": {
+    "description": "GrabBunny: liste fatte con Claude, salvate nell'app con un tocco."
+  },
+  "plugins": [
+    {
+      "name": "grabbunny",
+      "source": "./plugins/grabbunny",
+      "description": "Liste fatte con Claude, salvate nell'app GrabBunny con un tocco."
+    }
+  ]
+}
